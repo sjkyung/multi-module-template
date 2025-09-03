@@ -4,6 +4,6 @@ plugins {
 }
 
 dependencies {
-    implementation(project(":application"))
+    implementation(project(":template-application"))
     implementation("org.springframework.boot:spring-boot-starter-web")
 }
